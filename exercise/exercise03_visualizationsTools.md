@@ -7,12 +7,7 @@ The objective of this exercise was to test different visualization tools and lib
 
 The aim was to compare different ways of presenting road safety information, explore alternative chart designs, and identify the most suitable tools for communicating the findings of the project.
 
-The tests focused on:
-
-- Road deaths.
-- Progress towards the 2030 road safety reduction target.
-- Road deaths per million inhabitants.
-- The relationship between car ownership and road deaths.
+The tests focused on road deaths, progress towards the 2030 road safety reduction target, road deaths per million inhabitants, and the relationship between car ownership and road deaths.
 
 ## 2. Tools Tested
 
@@ -57,22 +52,7 @@ Plotly offered interactive visualization capabilities. Its scatter plot allowed 
 
 ### Datawrapper
 
-Datawrapper provides a straightforward online approach to creating both line and scatter charts.
-
-The line chart offered an alternative presentation of actual EU road deaths against the benchmark pathways, while the scatter plot allowed the relationship between car ownership and road death rates to be explored.
-
-The tested scatter plot did not display country labels directly beside the data points, making it more difficult to identify individual countries from the static chart.
-
-### Summary of the comparison
-
-| Feature | Matplotlib | Plotly | Datawrapper |
-|---|---|---|---|
-| Type | Python library | Python library | Online visualization platform |
-| Static charts | Yes | Yes | Yes |
-| Interactive charts | Limited | Yes | Yes |
-| Design customization | High | High | Editor-based |
-| Python coding required | Yes | Yes | No |
-| Main use in this project | Main project charts | Interactive scatter plot | Alternative line and scatter charts |
+Datawrapper provides a straightforward online approach to creating both line and scatter charts. The line chart offered an alternative presentation of actual EU road deaths against the benchmark pathways, while the scatter plot allowed the relationship between car ownership and road death rates to be explored. The tested scatter plot did not display country labels directly beside the data points, making it more difficult to identify individual countries from the static chart.
 
 Matplotlib and Plotly are Python visualization libraries, whereas Datawrapper is an online data visualization platform.
 
