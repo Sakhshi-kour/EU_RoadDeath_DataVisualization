@@ -1,7 +1,7 @@
 ## Exercise 1 — Personal Statement on the Use of AI
 
 **Student:** Sakhshi kour  
-**Project:** EU Road Death Reduction, 2019–2024: Which Countries Are on the Path to 2030?  
+**Project:** EU Road Death Reduction, 2019–2024: Progress Towards the 2030 Road Death Reduction Target?  
 **Learning Agreement:** Version 1, December 2026
 
 ## 1. What I have read
